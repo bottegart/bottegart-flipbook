@@ -1,5 +1,5 @@
 import sys, html, random
-sys.path.insert(0, '/tmp/claude-0/s/906332992781/scratchpad/pdf')
+sys.path.insert(0, '/home/user/bottegart-flipbook/copione/sorgenti')
 from content import SCRIPT
 
 IMG = '/home/user/bottegart-flipbook/copione/immagini/'

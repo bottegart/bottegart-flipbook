@@ -75,7 +75,7 @@ SCRIPT = [
 ('M', 'Danza Russa · dallo Schiaccianoci', 'quartetto'),
 
 ('S', 'Una città in festa', 'party'),
-('L', 'DARIO', None, 'Mentre la città era in festa per aver fatto amicizia con gli Arcicani, animali che in fondo abbaiavano così forte perché nessuno aveva mai provato ad avvicinarsi, ma il loro aspetto e la loro lingua, così diverse, non riusciva a farsi intendere.'),
+('L', 'DARIO', None, 'Mentre la città era in festa per aver fatto amicizia con gli Arcicani, animali che in fondo abbaiavano così forte perché nessuno aveva mai provato ad avvicinarsi, ma il loro aspetto e la loro lingua, così diverse, erano il motivo per cui non riuscivano a intendersi, Marco si godeva il suo momento di gloria.'),
 ('L', 'GRETA', None, 'Le persone in piazza inneggiavano al piccolo terrestre per la grandiosa idea e vollero festeggiare con balli e canti! Cominciarono a ritmo di valzer…'),
 ('M', 'Valzer in Sol', 'Linda'),
 ('L', 'GRETA', None, 'Proseguirono poi, tra scherzi e risate, con un bellissimo tango!'),
@@ -108,7 +108,7 @@ SCRIPT = [
 ('L', 'ADELE', 'Marco', 'Credo di aver compreso quanto mi vuoi dire e voglio anch’io fare la mia parte. Sulla Terra dobbiamo ancora lavorare tanto, ma sono sicuro che possiamo farcela anche noi!'),
 ('M', 'Oh Little Town of Bethlehem', 'tutto l’ensemble'),
 ('L', 'DARIO', None, 'Nel Pianeta degli Alberi di Natale le macchine e i robot svolgono tutte le mansioni, ma per quanto bravissimi nel loro lavoro, una cosa non riusciranno a farla davvero.'),
-('L', 'ADELE', None, '50 anni fa Gianni Rodari scrive una storia che parla anche ai nostri giorni. A quel tempo c’era la paura di una guerra atomica tra grandi potenze e, ascoltando qualche telegiornale e sentendo gli adulti parlare, sembra che anche oggi non siamo tanto lontani.'),
+('L', 'ADELE', None, 'Più di sessanta anni fa Gianni Rodari scrive una storia che parla anche ai nostri giorni. A quel tempo c’era la paura di una guerra atomica tra grandi potenze e, ascoltando qualche telegiornale e sentendo gli adulti parlare, sembra che anche oggi non siamo tanto lontani.'),
 ('L', 'PIETRO', None, 'Intelligenza artificiale che risponde alle nostre domande, poca pazienza a rispettare le regole e voler avere tutto e subito. È la descrizione di un Pianeta lontano, o di quello che accade tutti i giorni?'),
 ('L', 'MATILDE', None, 'Rodari affida la fine di questa storia a bambini di quinta elementare, proprio come me, Greta e Adele. Immagina che le quinte elementari di tutto il mondo possano gemellarsi per diffondere un messaggio di fratellanza, amore e speranza.'),
 ('L', 'GRETA', None, 'Certo, anche noi bambini litighiamo, anzi, e pure di brutto! Però poco dopo riusciamo a fare la pace, perché sappiamo quanto sia bello e importante aiutarci tra di noi per superare le difficoltà.'),
